@@ -1,0 +1,23 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Dependencies
+node_modules/
+/vendor/
+/laravel_app/vendor/
+
+# Laravel runtime, testing & symlinks
+/public_html/hot
+/public_html/storage
+.phpunit.cache/
+.phpunit.result.cache
+auth.json
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
